@@ -14,6 +14,7 @@ The goal of this project is to detect phishing websites—fraudulent sites that 
 * Deploy a Scalable Solution: Create a system that can detect phishing sites in real-time for practical use.
 
 **Dataset**
+
 The dataset contains features commonly found to indicate phishing, such as:
 
 * URL Length: Longer URLs may be an indicator of phishing.
